@@ -184,7 +184,7 @@ def _away(state, user, days):
 
 
 def system_of(client, i):
-    return client.calls[i]["system"][0]["text"]
+    return "".join(block["text"] for block in client.calls[i]["system"])
 
 
 def test_wiedereinstieg_nach_pause(tmp_path):
