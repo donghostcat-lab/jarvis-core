@@ -5,4 +5,4 @@ Skills und Chief of Staff. Zugänge (Telegram, Alexa, Slack …) und konkrete
 Anbindungen leben in den Profil-Repos.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"

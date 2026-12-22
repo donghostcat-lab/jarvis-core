@@ -34,6 +34,10 @@ Antworten und Code-Kommentare auf Deutsch; README auf Englisch.
 
 ### Versionshistorie
 
+- **v0.1.1** (patch on the v0.1.x line, no new features): the prompt cache survives a new day and a
+  per-call note. `Brain._system` returns two blocks: the stable prompt with `cache_control`, then the
+  date and the note without it. Upgrade note: a subclass that appends fixed text to the last block must
+  append it to the block that carries `cache_control`.
 - **v0.1.0** – Erste Abspaltung aus `donghostcat-lab/Jarvis` (Stand PR #11): Kern-Module,
   `build_core_tools`, eingebaute Skills `chief-of-staff` und `marketing-psychology`,
   `persona` pro Profil, Vorlage `templates/jarvis-job/`.
